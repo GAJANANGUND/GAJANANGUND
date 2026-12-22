@@ -38,7 +38,7 @@
 
 ### Database & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postman,git,github,vscode,idea" />
 </p>
 
 ---
