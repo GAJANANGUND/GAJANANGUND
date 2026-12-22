@@ -1,5 +1,5 @@
 
-<!-- PROFILE INTRODUCTION -->
+<!-- ================= PROFILE HEADER ================= -->
 
 <h1 align="center">Hi 👋, I'm Gajanan Gund</h1>
 
@@ -8,7 +8,16 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;Learning+Java+and+Data+Structures;Building+Programming+Projects;Improving+Problem+Solving+Skills" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Learning+Java+and+Data+Structures;Building+Programming+Projects;Improving+Problem+Solving+Skills" alt="Typing introduction" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/GAJANANGUND">
+    <img src="https://img.shields.io/badge/GitHub-GAJANANGUND-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/gajanangund7218/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
 
 ---
@@ -21,25 +30,53 @@
 - 🚀 Practicing daily logic-building programs.
 - 📚 Interested in Software Development and Problem Solving.
 - 📍 Based in Pune, Maharashtra, India.
+- 🎯 Goal: To become a skilled Software Developer.
 
 ---
 
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" alt="Programming Languages" />
 </p>
 
 ### Web Technologies
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" alt="Web Technologies" />
 </p>
 
-### Database & Tools
+### Database
+
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postman,git,github,vscode,idea,jupitor notebook" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" alt="Databases" />
 </p>
+
+### Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,anaconda" alt="Development Tools" />
+</p>
+
+
+## 🧩 Technical Domains
+
+- Data Structures and Algorithms (DSA)
+- Object-Oriented Programming (OOP)
+- Full-Stack Development
+- System Design
+
+---
+
+## 🌱 Currently Exploring
+
+- React
+- Docker
+- AWS (Amazon Web Services)
+- Kubernetes
+- Microservices
 
 ---
 
@@ -59,12 +96,16 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=GAJANANGUND&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GAJANANGUND&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=GAJANANGUND&show_icons=true&theme=tokyonight" height="165" alt="GitHub Statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GAJANANGUND&layout=compact&theme=tokyonight" height="165" alt="Top Languages" />
 </p>
 
+---
+
+## 🔥 GitHub Streak
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=GAJANANGUND&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=GAJANANGUND&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
@@ -72,11 +113,11 @@
 ## 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/gajanangund7218/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  <a href="https://www.linkedin.com/in/gajanangund7218/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/GAJANANGUND">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
