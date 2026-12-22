@@ -41,11 +41,6 @@
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,postman,git,github,vscode,idea,jupitor notebook" />
 </p>
 
-### Technical Domains
-<p>
-  <img src="https://skillicons.dev/icons?i=data structures and algorithms, object oriented programming" />
-</p>
-
 ---
 
 ## 📂 My GitHub Repositories
